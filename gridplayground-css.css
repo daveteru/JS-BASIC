@@ -1,0 +1,29 @@
+body {
+    background-color: rgb(205, 212, 205)
+    ;
+}
+
+h1{
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(41, 114, 46);
+}
+
+.container{
+    display: grid;
+    place-content: center;
+    border:2px solid hsl(210deg 8% 50%);
+    background-color: rgb(162, 255, 253);
+    border-radius: 4px;
+    aspect-ratio: 1/1;
+    max-width: 100%;
+    max-height: 100%;
+}
+
+.wrap{
+    display: grid;
+    background-color: yellow;
+    width: 500px;
+    padding: 10px;
+    height: 500px;
+    grid-template-columns: repeat(7, 1fr)
+}
